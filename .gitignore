@@ -1,8 +1,2 @@
 ######################
 .DS_Store
-
-# Ingored files #
-######################
-app
-build
-node_modules
